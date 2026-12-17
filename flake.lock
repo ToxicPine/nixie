@@ -31,11 +31,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1788910310,
-        "narHash": "sha256-8FGBpHts/7P2hJPM186mKqi/krMaUQbSRZsWjDeLYQE=",
+        "lastModified": 1797535837,
+        "narHash": "sha256-mU1T3JFhmee74Z4+om3pjixxHV8K2mhc3V71MOStQQ0=",
         "owner": "ToxicPine",
         "repo": "fakedir",
-        "rev": "b7ea4633df9818ac9b372f1e8fedf99807176b4c",
+        "rev": "cb5e4240fbaedc648913294706a7dba0706c994f",
         "type": "github"
       },
       "original": {
